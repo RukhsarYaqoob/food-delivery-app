@@ -45,7 +45,7 @@ function Nav() {
     </button>
       <div onClick={()=>setShowCard(true)}
       className='relative w-11 h-11 md:w-15 md:h-15 cursor-pointer bg-[#ced4da] dark:bg-[#393a41] flex justify-center items-center rounded-md shadow-xl' >
-        <span className='absolute top-0 right-1 md:right-3 text-sm md:text-lg text-[#eb5e28] font-bold'>{items.length}</span>
+        <span className='absolute top-0 right-1 md:right-3 text-sm md:text-lg text-[#eb5e28] font-bold'>{items.reduce((total, item) => total + (item.qty || 1), 0)}</span>
         <BiShoppingBag className='w-7 h-7 md:w-8 md:h-8 text-[#eb5e28] ' />
       </div>
       </div>
